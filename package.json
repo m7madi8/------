@@ -1,0 +1,35 @@
+{
+  "name": "markiz-website",
+  "version": "1.0.0",
+  "description": "موقع ويب احترافي لشركة Markiz المتخصصة في تجارة وتوزيع المواد",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "live-server --port=8000",
+    "build": "echo 'No build process needed for static site'",
+    "test": "echo 'No tests specified'"
+  },
+  "keywords": [
+    "markiz",
+    "website",
+    "html",
+    "css",
+    "javascript",
+    "tailwindcss",
+    "responsive",
+    "arabic"
+  ],
+  "author": "Markiz Team",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/markiz-website.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/markiz-website/issues"
+  },
+  "homepage": "https://github.com/yourusername/markiz-website#readme"
+} 

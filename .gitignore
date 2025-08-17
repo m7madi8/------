@@ -1,0 +1,77 @@
+# ملفات النظام
+.DS_Store
+Thumbs.db
+
+# ملفات IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ملفات مؤقتة
+*.tmp
+*.temp
+*.log
+
+# ملفات النسخ الاحتياطي
+*.bak
+*.backup
+
+# ملفات البيئة
+.env
+.env.local
+.env.production
+.env.example
+
+# مجلدات node_modules (إذا تم إضافة Node.js لاحقاً)
+node_modules/
+
+# ملفات التوزيع
+dist/
+build/
+backup-*.tar.gz
+
+# ملفات SSL
+ssl/
+*.pem
+*.key
+*.crt
+
+# ملفات المراقبة
+monitoring/
+prometheus.yml
+
+# ملفات Docker
+.docker/
+docker-compose.override.yml
+
+# ملفات التحميل
+uploads/
+images/uploads/
+
+# ملفات التقارير
+reports/
+*.report
+*.log
+
+# ملفات الاختبار
+coverage/
+.nyc_output/
+test-results/
+
+# ملفات المحرر
+.vscode/settings.json
+.idea/workspace.xml
+*.sublime-project
+*.sublime-workspace
+
+# ملفات النظام
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ملفات مؤقتة إضافية
+*.swp
+*.swo
+*~
+.#* 

@@ -1,0 +1,55 @@
+# ملفات Git
+.git
+.gitignore
+.gitattributes
+
+# ملفات التوثيق
+README.md
+CHANGELOG.md
+CONTRIBUTING.md
+SECURITY.md
+CODE_OF_CONDUCT.md
+ISSUE_TEMPLATE.md
+PULL_REQUEST_TEMPLATE.md
+DEPLOYMENT.md
+
+# ملفات التطوير
+package.json
+package-lock.json
+node_modules/
+
+# ملفات إعدادات المحرر
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ملفات مؤقتة
+*.tmp
+*.temp
+*.log
+
+# ملفات النسخ الاحتياطي
+*.bak
+*.backup
+
+# ملفات البيئة
+.env
+.env.local
+.env.production
+
+# ملفات Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# ملفات إعدادات الخوادم
+nginx.conf
+.htaccess
+firebase.json
+netlify.toml
+vercel.json
+
+# ملفات أخرى
+*.md
+!favicon.svg 

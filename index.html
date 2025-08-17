@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Markiz - شركة تجارة وتوزيع المواد</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta name="description" content="شركة Markiz المتخصصة في تجارة وتوزيع المواد المختلفة مثل البلاستيك، الورقيات، الفلين، السلفر، النثريات، ولوازم التنظيف">
+    <meta name="keywords" content="Markiz, مواد تغليف, بلاستيك, ورقيات, فلين, سلفر, نثريات, لوازم تنظيف">
+    <meta name="author" content="Markiz">
+    <meta property="og:title" content="Markiz - شركة تجارة وتوزيع المواد">
+    <meta property="og:description" content="كل ما تحتاجه من مواد التغليف والنظافة تحت سقف واحد">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="">
+    <meta property="og:image" content="">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#D4AF37',
+                        secondary: '#1F2937',
+                        accent: '#F8F6F2',
+                        'teal-color': '#0F766E'
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50">
+    <!-- شريط التنقل -->
+    <nav class="navbar bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- الشعار -->
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 logo-container">
+                        <img src="markiz-logo.png" alt="Markiz Logo" class="h-12 w-auto logo-image" />
+                    </div>
+                </div>
+                
+                <!-- روابط التنقل -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8 space-x-reverse">
+                        <a href="#home" class="nav-link text-gray-700 hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition-colors">الرئيسية</a>
+                        <a href="#products" class="nav-link text-gray-700 hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition-colors">الأصناف</a>
+                        <a href="#about" class="nav-link text-gray-700 hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition-colors">من نحن</a>
+                        <a href="#contact" class="nav-link text-gray-700 hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition-colors">تواصل معنا</a>
+                    </div>
+                </div>
+                
+
+                
+                <!-- قائمة الهاتف -->
+                <div class="md:hidden flex items-center gap-3">
+                    <button id="cart-button" class="text-gray-700 mr-3">
+                        <i class="fas fa-shopping-cart text-xl"></i>
+                        <span id="cartCount" class="align-middle text-xs text-white bg-primary rounded-full px-2 py-0.5 ml-1">0</span>
+                    </button>
+                    <button id="mobile-menu-button" class="text-gray-700">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- القائمة المنسدلة للهاتف -->
+        <div id="mobile-menu" class="hidden md:hidden mobile-menu-luxury">
+            <div class="px-6 py-8 space-y-4">
+                <div class="text-center mb-6 mobile-menu-header">
+                    <div class="logo-container-mobile mb-3">
+                        <img src="markiz-logo.png" alt="Markiz Logo" class="h-8 w-auto mx-auto logo-image-mobile" />
+                    </div>
+                    <p class="text-sm text-gray-500">الوجهة الأولى للمواد المختلفة</p>
+                </div>
+                
+                <div class="space-y-3 mobile-menu-items">
+                    <a href="#home" class="mobile-menu-item group mobile-menu-item-1">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center">
+                                <div class="w-10 h-10 bg-gradient-to-br from-orange-500/20 to-orange-600/20 rounded-lg flex items-center justify-center mr-4 group-hover:from-orange-500/30 group-hover:to-orange-600/30 transition-all duration-300">
+                                    <i class="fas fa-home text-orange-600 text-lg"></i>
+                                </div>
+                                <span class="text-gray-800 font-medium">الرئيسية</span>
+                            </div>
+                            <i class="fas fa-chevron-left text-gray-400 group-hover:text-orange-600 transition-colors duration-300"></i>
+                        </div>
+                    </a>
+                    
+                    <a href="#products" class="mobile-menu-item group mobile-menu-item-2">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center">
+                                <div class="w-10 h-10 bg-gradient-to-br from-orange-500/20 to-orange-600/20 rounded-lg flex items-center justify-center mr-4 group-hover:from-orange-500/30 group-hover:to-orange-600/30 transition-all duration-300">
+                                    <i class="fas fa-boxes text-orange-600 text-lg"></i>
+                                </div>
+                                <span class="text-gray-800 font-medium">الأصناف</span>
+                            </div>
+                            <i class="fas fa-chevron-left text-gray-400 group-hover:text-orange-600 transition-colors duration-300"></i>
+                        </div>
+                    </a>
+                    
+                    <a href="#about" class="mobile-menu-item group mobile-menu-item-3">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center">
+                                <div class="w-10 h-10 bg-gradient-to-br from-orange-500/20 to-orange-600/20 rounded-lg flex items-center justify-center mr-4 group-hover:from-orange-500/30 group-hover:to-orange-600/30 transition-all duration-300">
+                                    <i class="fas fa-info-circle text-orange-600 text-lg"></i>
+                                </div>
+                                <span class="text-gray-800 font-medium">من نحن</span>
+                            </div>
+                            <i class="fas fa-chevron-left text-gray-400 group-hover:text-orange-600 transition-colors duration-300"></i>
+                        </div>
+                    </a>
+                    
+                    <a href="#contact" class="mobile-menu-item group mobile-menu-item-4">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center">
+                                <div class="w-10 h-10 bg-gradient-to-br from-orange-500/20 to-orange-600/20 rounded-lg flex items-center justify-center mr-4 group-hover:from-orange-500/30 group-hover:to-orange-600/30 transition-all duration-300">
+                                    <i class="fas fa-phone text-orange-600 text-lg"></i>
+                                </div>
+                                <span class="text-gray-800 font-medium">تواصل معنا</span>
+                            </div>
+                            <i class="fas fa-chevron-left text-gray-400 group-hover:text-orange-600 transition-colors duration-300"></i>
+                        </div>
+                    </a>
+                </div>
+                
+                <div class="border-t border-gray-200 pt-6 mt-6 mobile-menu-footer">
+                    <div class="flex items-center justify-center space-x-4 space-x-reverse">
+                        <div class="text-center mobile-badge-1">
+                            <div class="w-8 h-8 bg-gradient-to-br from-orange-500 to-orange-600 rounded-full flex items-center justify-center mb-1">
+                                <i class="fas fa-award text-white text-xs"></i>
+                            </div>
+                            <span class="text-xs text-gray-500">جودة عالية</span>
+                        </div>
+                        <div class="text-center mobile-badge-2">
+                            <div class="w-8 h-8 bg-gradient-to-br from-orange-500 to-orange-600 rounded-full flex items-center justify-center mb-1">
+                                <i class="fas fa-shipping-fast text-white text-xs"></i>
+                            </div>
+                            <span class="text-xs text-gray-500">توصيل سريع</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- البانر الرئيسي -->
+    <section id="home" class="hero-section pt-16 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 relative z-10">
+            <div class="text-center fade-in">
+                <!-- العنوان الرئيسي بتنسيق فاخر وهادئ -->
+                <h1 class="hero-title font-extrabold text-gray-800 leading-tight mb-6">
+                    <span class="pretitle block text-sm md:text-base text-gray-500 tracking-widest mb-2">أهلاً بك في</span>
+                    <span class="brand block text-5xl md:text-7xl gradient-text">Markiz</span>
+                </h1>
+
+                <!-- الوصف المبسط -->
+                <p class="text-lg md:text-xl text-gray-600 mb-8 max-w-2xl mx-auto leading-relaxed">
+                     ماكيز .. جودة تليق بك !
+                <!-- أزرار هادئة -->
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <a href="#products" class="px-8 py-3 rounded-xl text-base font-semibold text-white bg-primary hover:opacity-90 transition-colors">
+                        تصفح منتجاتنا
+                    </a>
+                    <a href="#contact" class="px-8 py-3 rounded-xl text-base font-semibold border border-primary text-primary hover:bg-primary hover:text-white transition-colors">
+                        تواصل معنا
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الأصناف -->
+    <section id="products" class="py-20 relative overflow-hidden products-section">
+        <!-- خلفية فخمة متحركة -->
+        <div class="absolute inset-0 bg-gradient-to-br from-white via-accent-color/20 to-white">
+            <!-- دوائر متحركة أنيقة -->
+            <div class="absolute top-20 right-10 w-80 h-80 bg-gradient-to-br from-primary/8 to-teal-color/8 rounded-full blur-3xl animate-float"></div>
+            <div class="absolute bottom-20 left-10 w-96 h-96 bg-gradient-to-br from-teal-color/6 to-primary/6 rounded-full blur-3xl animate-float" style="animation-delay: 2s;"></div>
+            <div class="absolute top-1/2 left-1/3 w-72 h-72 bg-gradient-to-br from-primary/4 to-teal-color/4 rounded-full blur-3xl animate-float" style="animation-delay: 4s;"></div>
+            <div class="absolute top-1/4 right-1/4 w-64 h-64 bg-gradient-to-br from-teal-color/5 to-primary/5 rounded-full blur-3xl animate-float" style="animation-delay: 6s;"></div>
+        </div>
+        
+        <!-- خطوط زخرفية فخمة -->
+        <div class="absolute inset-0 opacity-8">
+            <svg class="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+                <defs>
+                    <pattern id="products-grid" width="25" height="25" patternUnits="userSpaceOnUse">
+                        <path d="M 25 0 L 0 0 0 25" fill="none" stroke="currentColor" stroke-width="0.4"/>
+                        <circle cx="12.5" cy="12.5" r="2" fill="currentColor" opacity="0.3"/>
+                        <path d="M 0 12.5 L 25 12.5" fill="none" stroke="currentColor" stroke-width="0.2" opacity="0.5"/>
+                    </pattern>
+                </defs>
+                <rect width="100" height="100" fill="url(#products-grid)"/>
+            </svg>
+        </div>
+        
+        <!-- تأثيرات إضافية -->
+        <div class="absolute inset-0 bg-gradient-to-r from-transparent via-white/5 to-transparent animate-shimmer"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4 section-title">أصنافنا المميزة</h2>
+                <p class="text-lg text-gray-600">نقدم مجموعة شاملة من المواد عالية الجودة</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- بلاستيك -->
+                <div class="card luxury-card bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow p-6 fade-in">
+                    <div class="icon-container icon-luxury w-16 h-16 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-recycle text-2xl text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">بلاستيك</h3>
+                    <p class="text-gray-600 mb-4">منتجات بلاستيكية عالية الجودة للتغليف والاستخدام اليومي</p>
+                    <button onclick="showProducts('plastic')" class="btn-primary btn-luxury px-6 py-2 rounded-lg">
+                        تصفح المنتجات
+                    </button>
+                </div>
+
+                <!-- ورقيات -->
+                <div class="card luxury-card bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow p-6 fade-in">
+                    <div class="icon-container icon-luxury w-16 h-16 bg-green-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-file-alt text-2xl text-green-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">ورقيات</h3>
+                    <p class="text-gray-600 mb-4">أوراق ومنتجات ورقية صديقة للبيئة</p>
+                    <button onclick="showProducts('paper')" class="btn-primary btn-luxury px-6 py-2 rounded-lg" style="background: linear-gradient(135deg, #059669, #047857);">
+                        تصفح المنتجات
+                    </button>
+                </div>
+
+                <!-- فلين -->
+                <div class="card luxury-card bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow p-6 fade-in">
+                    <div class="icon-container icon-luxury w-16 h-16 bg-yellow-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-layer-group text-2xl text-yellow-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">فلين</h3>
+                    <p class="text-gray-600 mb-4">منتجات فلين متعددة الاستخدامات</p>
+                    <button onclick="showProducts('cork')" class="btn-primary btn-luxury px-6 py-2 rounded-lg" style="background: linear-gradient(135deg, #D97706, #B45309);">
+                        تصفح المنتجات
+                    </button>
+                </div>
+
+                <!-- سلفر -->
+                <div class="card luxury-card bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow p-6 fade-in">
+                    <div class="icon-container icon-luxury w-16 h-16 bg-gray-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-star text-2xl text-gray-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">سلفر</h3>
+                    <p class="text-gray-600 mb-4">منتجات سلفر فاخرة للعروض والهدايا</p>
+                    <button onclick="showProducts('silver')" class="btn-primary btn-luxury px-6 py-2 rounded-lg" style="background: linear-gradient(135deg, #4B5563, #374151);">
+                        تصفح المنتجات
+                    </button>
+                </div>
+
+                <!-- نثريات -->
+                <div class="card luxury-card bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow p-6 fade-in">
+                    <div class="icon-container icon-luxury w-16 h-16 bg-purple-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-gift text-2xl text-purple-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">نثريات</h3>
+                    <p class="text-gray-600 mb-4">نثريات ومستلزمات منزلية متنوعة</p>
+                    <button onclick="showProducts('accessories')" class="btn-primary btn-luxury px-6 py-2 rounded-lg" style="background: linear-gradient(135deg, #7C3AED, #6D28D9);">
+                        تصفح المنتجات
+                    </button>
+                </div>
+
+                <!-- لوازم تنظيف -->
+                <div class="card luxury-card bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow p-6 fade-in">
+                    <div class="icon-container icon-luxury w-16 h-16 bg-red-100 rounded-lg flex items-center justify-center mb-4">
+                        <i class="fas fa-broom text-2xl text-red-600"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">لوازم تنظيف</h3>
+                    <p class="text-gray-600 mb-4">منتجات تنظيف فعالة وآمنة</p>
+                    <button onclick="showProducts('cleaning')" class="btn-primary btn-luxury px-6 py-2 rounded-lg" style="background: linear-gradient(135deg, #DC2626, #B91C1C);">
+                        تصفح المنتجات
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم من نحن -->
+    <section id="about" class="py-20 relative overflow-hidden about-section">
+        <!-- خلفية فخمة متحركة -->
+        <div class="absolute inset-0 bg-gradient-to-br from-accent-color via-white/90 to-accent-color/40">
+            <!-- دوائر متحركة أنيقة -->
+            <div class="absolute top-10 left-10 w-60 h-60 bg-gradient-to-br from-primary/12 to-teal-color/12 rounded-full blur-3xl animate-float"></div>
+            <div class="absolute bottom-10 right-10 w-80 h-80 bg-gradient-to-br from-teal-color/10 to-primary/10 rounded-full blur-3xl animate-float" style="animation-delay: 1.5s;"></div>
+            <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-gradient-to-br from-primary/6 to-teal-color/6 rounded-full blur-3xl animate-float" style="animation-delay: 3s;"></div>
+            <div class="absolute top-1/4 right-1/4 w-72 h-72 bg-gradient-to-br from-teal-color/8 to-primary/8 rounded-full blur-3xl animate-float" style="animation-delay: 4.5s;"></div>
+            <div class="absolute bottom-1/4 left-1/4 w-56 h-56 bg-gradient-to-br from-primary/7 to-teal-color/7 rounded-full blur-3xl animate-float" style="animation-delay: 6s;"></div>
+        </div>
+        
+        <!-- خطوط زخرفية فخمة -->
+        <div class="absolute inset-0 opacity-10">
+            <svg class="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+                <defs>
+                    <pattern id="about-pattern" width="20" height="20" patternUnits="userSpaceOnUse">
+                        <circle cx="10" cy="10" r="1.5" fill="currentColor" opacity="0.4"/>
+                        <path d="M 20 0 L 0 0 0 20" fill="none" stroke="currentColor" stroke-width="0.3"/>
+                        <path d="M 0 10 L 20 10" fill="none" stroke="currentColor" stroke-width="0.2" opacity="0.6"/>
+                        <path d="M 10 0 L 10 20" fill="none" stroke="currentColor" stroke-width="0.2" opacity="0.6"/>
+                    </pattern>
+                </defs>
+                <rect width="100" height="100" fill="url(#about-pattern)"/>
+            </svg>
+        </div>
+        
+        <!-- تأثيرات إضافية -->
+        <div class="absolute inset-0 bg-gradient-to-r from-transparent via-white/8 to-transparent animate-shimmer" style="animation-delay: 1s;"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <!-- العنوان الرئيسي -->
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-6 section-title">من نحن</h2>
+            </div>
+            
+            <!-- المحتوى الرئيسي -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- النص التعريفي -->
+                <div class="lg:col-span-2 fade-in">
+                    <div class="bg-white/80 backdrop-blur-sm rounded-2xl p-8 shadow-xl border border-white/20 luxury-card about-card">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-3">
+                            <i class="fas fa-crown text-primary text-3xl"></i>
+                            شركة Markiz
+                        </h3>
+                        <p class="text-lg text-gray-700 mb-8 leading-relaxed">
+                            شركة <span class="font-bold text-primary">Markiz</span> 
+                            علامة تجارية فلسطينية متخصصة في المنتجات البلاستيكية الاستهلاكية، تقدم حلولًا عملية وعصرية للاستخدام اليومي بجودة عالية وطابع فاخر.
+نلتزم في ماركيز بتقديم منتجات مصممة بعناية لتواكب متطلبات الحياة العصرية، مع الحرص على تقديم خامات موثوقة، تفاصيل دقيقة، وتجربة استخدام مريحة وأنيقة.
+ماركيز... لأن الجودة ليست خيارًا، بل أسلوب حياة.
+
+                        </p>
+                        
+                        <!-- الإحصائيات -->
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                            <div class="text-center p-4 bg-gradient-to-br from-primary/10 to-teal-color/10 rounded-xl border border-primary/20 stats-card">
+                                <div class="text-3xl font-bold text-primary mb-2">25+</div>
+                                <div class="text-sm text-gray-600">سنوات خبرة</div>
+                            </div>
+                            <div class="text-center p-4 bg-gradient-to-br from-primary/10 to-teal-color/10 rounded-xl border border-primary/20 stats-card">
+                                <div class="text-3xl font-bold text-primary mb-2">1000+</div>
+                                <div class="text-sm text-gray-600">عميل راضي</div>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- الرؤية والرسالة -->
+                <div class="fade-in">
+                    <div class="space-y-6">
+                        <!-- الرؤية -->
+                        <div class="bg-gradient-to-br from-primary/5 to-teal-color/5 rounded-2xl p-6 border border-primary/20 luxury-card vision-mission-card hover:scale-105 transition-transform duration-300">
+                            <div class="flex items-center gap-4 mb-4">
+                                <div class="w-12 h-12 bg-gradient-to-br from-primary to-teal-color rounded-xl flex items-center justify-center shadow-lg about-icon">
+                                    <i class="fas fa-eye text-white text-lg"></i>
+                                </div>
+                                <h3 class="text-xl font-bold text-gray-800">رؤيتنا</h3>
+                            </div>
+                            <p class="text-gray-700 leading-relaxed">
+                                أن نكون <span class="font-semibold text-primary">الشريك الموثوق</span> في توفير جميع احتياجات عملائنا من المواد المختلفة، مع الحفاظ على أعلى معايير الجودة والخدمة.
+                            </p>
+                        </div>
+                        
+                        <!-- الرسالة -->
+                        <div class="bg-gradient-to-br from-teal-color/5 to-primary/5 rounded-2xl p-6 border border-teal-color/20 luxury-card vision-mission-card hover:scale-105 transition-transform duration-300">
+                            <div class="flex items-center gap-4 mb-4">
+                                <div class="w-12 h-12 bg-gradient-to-br from-teal-color to-primary rounded-xl flex items-center justify-center shadow-lg about-icon">
+                                    <i class="fas fa-bullseye text-white text-lg"></i>
+                                </div>
+                                <h3 class="text-xl font-bold text-gray-800">رسالتنا</h3>
+                            </div>
+                            <p class="text-gray-700 leading-relaxed">
+                                تقديم <span class="font-semibold text-teal-color">منتجات عالية الجودة</span> بأسعار منافسة مع خدمة عملاء متميزة، وضمان رضا العملاء من خلال الالتزام بالجودة والموثوقية.
+                            </p>
+                        </div>
+                        
+                        <!-- القيم -->
+                        <div class="bg-gradient-to-br from-primary/5 to-teal-color/5 rounded-2xl p-6 border border-primary/20 luxury-card vision-mission-card hover:scale-105 transition-transform duration-300">
+                            <div class="flex items-center gap-4 mb-4">
+                                <div class="w-12 h-12 bg-gradient-to-br from-primary to-teal-color rounded-xl flex items-center justify-center shadow-lg about-icon">
+                                    <i class="fas fa-heart text-white text-lg"></i>
+                                </div>
+                                <h3 class="text-xl font-bold text-gray-800">قيمنا</h3>
+                            </div>
+                            <div class="space-y-3">
+                                <div class="flex items-center values-list">
+                                    <i class="fas fa-check-circle text-primary ml-2"></i>
+                                    <span class="text-gray-700">الجودة العالية</span>
+                                </div>
+                                <div class="flex items-center values-list">
+                                    <i class="fas fa-check-circle text-primary ml-2"></i>
+                                    <span class="text-gray-700">الموثوقية</span>
+                                </div>
+                                <div class="flex items-center values-list">
+                                    <i class="fas fa-check-circle text-primary ml-2"></i>
+                                    <span class="text-gray-700">خدمة العملاء</span>
+                                </div>
+                                <div class="flex items-center values-list">
+                                    <i class="fas fa-check-circle text-primary ml-2"></i>
+                                    <span class="text-gray-700">الابتكار</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم التواصل -->
+    <section id="contact" class="py-20 relative overflow-hidden contact-section">
+        <!-- خلفية رقيقة -->
+        <div class="absolute inset-0 bg-gradient-to-br from-white via-accent-color/10 to-white"></div>
+        
+        <!-- خطوط زخرفية رقيقة -->
+        <div class="absolute inset-0 opacity-3">
+            <svg class="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+                <defs>
+                    <pattern id="contact-pattern" width="50" height="50" patternUnits="userSpaceOnUse">
+                        <path d="M 50 0 L 0 0 0 50" fill="none" stroke="currentColor" stroke-width="0.3"/>
+                        <circle cx="25" cy="25" r="1" fill="currentColor" opacity="0.2"/>
+                    </pattern>
+                </defs>
+                <rect width="100" height="100" fill="url(#contact-pattern)"/>
+            </svg>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4 section-title">تواصل معنا</h2>
+                <p class="text-lg text-gray-600">نحن هنا لمساعدتك في تلبية احتياجاتك</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- نموذج التواصل -->
+                <div class="fade-in">
+                    <form class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700 mb-2">الاسم الكامل</label>
+                            <input type="text" id="name" name="name" required 
+                                   class="form-input form-luxury w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                        </div>
+                        <div>
+                            <label for="phone" class="block text-sm font-medium text-gray-700 mb-2">رقم الهاتف</label>
+                            <input type="tel" id="phone" name="phone" required 
+                                   class="form-input form-luxury w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700 mb-2">الرسالة</label>
+                            <textarea id="message" name="message" rows="4" required 
+                                      class="form-input form-luxury w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary btn-luxury w-full text-white py-3 rounded-lg font-medium transition-colors">
+                            إرسال الرسالة
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- معلومات التواصل -->
+                <div class="fade-in">
+                    <div class="space-y-6">
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-phone text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-gray-800">الهاتف</h3>
+                                <p class="text-gray-600">+972597642101</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-envelope text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-gray-800">البريد الإلكتروني</h3>
+                                <p class="text-gray-600">markiz.m.r.on@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-map-marker-alt text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-gray-800">العنوان</h3>
+                                <p class="text-gray-600"> الخليل - خاراس</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-primary rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-clock text-white"></i>
+                            </div>
+                           
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="relative overflow-hidden text-white py-12 footer-section">
+        <!-- خلفية رقيقة -->
+        <div class="absolute inset-0 bg-gradient-to-br from-gray-800 via-gray-700 to-gray-900"></div>
+        
+        <!-- خطوط زخرفية رقيقة -->
+        <div class="absolute inset-0 opacity-5">
+            <svg class="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+                <defs>
+                    <pattern id="footer-pattern" width="60" height="60" patternUnits="userSpaceOnUse">
+                        <path d="M 60 0 L 0 0 0 60" fill="none" stroke="currentColor" stroke-width="0.4"/>
+                        <circle cx="30" cy="30" r="1.5" fill="currentColor" opacity="0.3"/>
+                    </pattern>
+                </defs>
+                <rect width="100" height="100" fill="url(#footer-pattern)"/>
+            </svg>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">Markiz</h3>
+                    <p class="text-gray-300">شركة رائدة في تجارة وتوزيع المواد المختلفة</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">روابط سريعة</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-gray-300 hover:text-white transition-colors">الرئيسية</a></li>
+                        <li><a href="#products" class="text-gray-300 hover:text-white transition-colors">الأصناف</a></li>
+                        <li><a href="#about" class="text-gray-300 hover:text-white transition-colors">من نحن</a></li>
+                        <li><a href="#contact" class="text-gray-300 hover:text-white transition-colors">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">تواصل معنا</h4>
+                    <div class="space-y-2 text-gray-300">
+                        <p><i class="fas fa-phone ml-2"></i>+972597642101</p>
+                        <p><i class="fas fa-envelope ml-2"></i>markiz.m.r.on@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-300">
+                <p>&copy; 2025 Markiz. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <!-- Modal للمنتجات -->
+    <div id="productsModal" class="modal fixed inset-0 bg-black bg-opacity-50 hidden z-50">
+        <div class="flex items-center justify-center min-h-screen p-4">
+            <div class="modal-content bg-white rounded-xl max-w-4xl w-full max-h-[90vh] overflow-y-auto relative">
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-6">
+                        <h3 id="modalTitle" class="text-2xl font-bold text-gray-800"></h3>
+                        <!-- زر إغلاق في العنوان -->
+                        <button onclick="closeModal()" class="text-gray-500 hover:text-red-500 transition-colors duration-300 flex items-center gap-2 px-3 py-2 rounded-lg hover:bg-gray-100">
+                            <i class="fas fa-times text-lg"></i>
+                            <span class="text-sm font-medium">إغلاق</span>
+                        </button>
+                    </div>
+                    <div id="modalContent" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- سيتم ملء المحتوى ديناميكياً -->
+                    </div>
+                    
+                    <!-- زر إغلاق في الأسفل -->
+                    <div class="flex justify-center mt-8">
+                        <button onclick="closeModal()" class="modal-close-bottom text-white px-8 py-3 rounded-lg shadow-lg transition-all duration-300 flex items-center gap-3">
+                            <i class="fas fa-times text-lg"></i>
+                            <span class="font-medium">إغلاق النافذة</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Drawer -->
+    <div id="cartDrawer" class="hidden fixed inset-0 z-50">
+        <div class="absolute inset-0 bg-black bg-opacity-25" onclick="closeCart()"></div>
+        <aside class="absolute top-0 right-0 h-full w-full sm:w-2/3 md:w-1/2 lg:w-1/3 bg-white shadow-2xl overflow-y-auto transform translate-x-full transition-transform duration-300" id="cartDrawerPanel">
+            <div class="p-5 border-b flex items-center justify-between">
+                <h3 class="text-lg font-bold text-gray-800">سلة المنتجات</h3>
+                <button onclick="closeCart()" class="text-gray-500 hover:text-red-500"><i class="fas fa-times"></i></button>
+            </div>
+            <div id="cartItems" class="p-5 space-y-4">
+                <!-- Items render here -->
+            </div>
+            <div class="p-5 border-t">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-gray-700 font-semibold">الإجمالي</span>
+                    <span id="cartTotal" class="text-primary font-bold">0 ₪</span>
+                </div>
+                <button onclick="checkoutWhatsApp()" class="w-full btn-primary py-3 rounded-lg text-white font-semibold">إتمام الطلب عبر واتساب</button>
+            </div>
+        </aside>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 

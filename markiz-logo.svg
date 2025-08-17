@@ -1,0 +1,6 @@
+<svg width="120" height="40" viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="120" height="40" rx="12" fill="#F5F1EB"/>
+  <text x="16" y="28" font-family="Cairo, Arial, sans-serif" font-size="28" font-weight="bold" fill="#FF9F1C" letter-spacing="2">Markiz</text>
+  <circle cx="105" cy="13" r="6" fill="#2EC4B6"/>
+  <circle cx="105" cy="13" r="3" fill="#F5F1EB"/>
+</svg> 

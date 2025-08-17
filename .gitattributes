@@ -1,0 +1,35 @@
+# تعيين نوع الملفات النصية
+*.html text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.xml text eol=lf
+
+# تعيين نوع الملفات الثنائية
+*.svg binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+
+# تجاهل مسافات البياض في نهاية السطور
+*.html -whitespace
+*.css -whitespace
+*.js -whitespace
+*.md -whitespace
+*.txt -whitespace
+*.json -whitespace
+*.xml -whitespace
+
+# تعيين لغة البرمجة للملفات
+*.html linguist-language=HTML
+*.css linguist-language=CSS
+*.js linguist-language=JavaScript
+*.md linguist-language=Markdown
+*.json linguist-language=JSON
+*.xml linguist-language=XML
+*.svg linguist-language=SVG 
